@@ -21,3 +21,5 @@ Yaptıdığım algoritmanın çıktılarında öğrenin notları olan AA, BB, CC
 https://github.com/emirhancinaz/yzm101-odev/blob/main/Ba%C5%9Fl%C4%B1ks%C4%B1z%20Diyagram.drawio.png
 
 KISA DEĞERLENDİRME: Adım 3'te dosyanın yolunu nasıl bağlayacağım hakkında çok zorlandım. Diğerleri yapılabilir düzeydeydi.
+
+https://github.com/emirhancinaz/yzm101-odev
